@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "expo-wrap-around-screen",
-    "slug": "expo-wrap-around-screen",
+    "name": "expo-linear-3d-loader",
+    "slug": "expo-linear-3d-loader",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
